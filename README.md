@@ -2,6 +2,8 @@ Chisel 3
 =======
 Chisel is a mod for Minecraft which adds aesthetic blocks to the game through the use of a chisel.  
 
+For decorative variants of blocks from other mods, install Chisel Compat alongside Chisel.
+
 Originally created by
 AUTOMATIC_MAIDEN, it was ported to Minecraft 1.7.2 by asie, and maintained by Pokefenn during 1.7.10.
 

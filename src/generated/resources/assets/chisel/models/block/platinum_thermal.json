@@ -1,8 +1,0 @@
-{
-  "parent": "minecraft:block/cube_bottom_top",
-  "textures": {
-    "bottom": "chisel:block/platinum/platinum_thermal-bottom",
-    "side": "chisel:block/platinum/platinum_thermal-side",
-    "top": "chisel:block/platinum/platinum_thermal-top"
-  }
-}

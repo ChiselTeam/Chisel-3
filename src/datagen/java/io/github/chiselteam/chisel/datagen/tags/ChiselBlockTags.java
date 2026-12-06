@@ -3,9 +3,6 @@ package io.github.chiselteam.chisel.datagen.tags;
 import io.github.chiselteam.chisel.Chisel;
 import io.github.chiselteam.chisel.api.family.VariantFamily;
 import io.github.chiselteam.chisel.content.ChiselFamilies;
-import io.github.chiselteam.chisel.content.compat.dyenamics.DnOakFramedStainedGlassFamily;
-import io.github.chiselteam.chisel.content.compat.dyenamics.DnStainedGlassFamily;
-import io.github.chiselteam.chisel.content.compat.dyenamics.DnSteelFramedStainedGlassFamily;
 import io.github.chiselteam.chisel.registry.ChiselBlocks;
 import io.github.chiselteam.chisel.registry.ChiselTags;
 import net.minecraft.core.HolderLookup;
@@ -81,26 +78,12 @@ public class ChiselBlockTags extends BlockTagsProvider {
         addToTag(BlockTags.MINEABLE_WITH_HOE, ChiselFamilies.SCULK.getFamily());
 
         // MARK: PICKAXE
-        addToTag(BlockTags.MINEABLE_WITH_PICKAXE, ChiselFamilies.AE2_FLUIX.getFamily());
-        addToTag(BlockTags.MINEABLE_WITH_PICKAXE, ChiselFamilies.ALUMINUM.getFamily());
-        addToTag(BlockTags.MINEABLE_WITH_PICKAXE, ChiselFamilies.ANTIMONY.getFamily());
-        addToTag(BlockTags.MINEABLE_WITH_PICKAXE, ChiselFamilies.BRASS.getFamily());
-        addToTag(BlockTags.MINEABLE_WITH_PICKAXE, ChiselFamilies.ATM_ANCIENT_STONE.getFamily());
         addToTag(BlockTags.MINEABLE_WITH_PICKAXE, ChiselFamilies.ANDESITE.getFamily());
         addToTag(BlockTags.MINEABLE_WITH_PICKAXE, ChiselFamilies.ANTIBLOCK.getFamily());
-        addToTag(BlockTags.MINEABLE_WITH_PICKAXE, ChiselFamilies.TC_ARCANE_STONE.getFamily());
         addToTag(BlockTags.MINEABLE_WITH_PICKAXE, ChiselFamilies.BASALT.getFamily());
         addToTag(BlockTags.MINEABLE_WITH_PICKAXE, ChiselFamilies.BRICKS.getFamily());
-        addToTag(BlockTags.MINEABLE_WITH_PICKAXE, ChiselFamilies.BRONZE.getFamily());
-        addToTag(BlockTags.MINEABLE_WITH_PICKAXE, ChiselFamilies.CHROMIUM.getFamily());
-        addToTag(BlockTags.MINEABLE_WITH_PICKAXE, ChiselFamilies.AE2_CERTUS.getFamily());
-        addToTag(BlockTags.MINEABLE_WITH_PICKAXE, ChiselFamilies.AE2_SKY_STONE.getFamily());
         addToTag(BlockTags.MINEABLE_WITH_PICKAXE, ChiselFamilies.BLACKSTONE.getFamily());
-        addToTag(BlockTags.MINEABLE_WITH_PICKAXE, ChiselFamilies.CHARCOAL.getFamily());
         addToTag(BlockTags.MINEABLE_WITH_PICKAXE, ChiselFamilies.COAL.getFamily());
-        addToTag(BlockTags.MINEABLE_WITH_PICKAXE, ChiselFamilies.COAL_COKE.getFamily());
-        addToTag(BlockTags.MINEABLE_WITH_PICKAXE, ChiselFamilies.COBALT.getFamily());
-        addToTag(BlockTags.MINEABLE_WITH_PICKAXE, ChiselFamilies.CONSTANTAN.getFamily());
         addToTag(BlockTags.MINEABLE_WITH_PICKAXE, ChiselFamilies.COBBLESTONE.getFamily());
         addToTag(BlockTags.MINEABLE_WITH_PICKAXE, ChiselFamilies.C_CONCRETE.getFamily());
         addToTag(BlockTags.MINEABLE_WITH_PICKAXE, ChiselFamilies.CALCITE.getFamily());
@@ -113,10 +96,6 @@ public class ChiselBlockTags extends BlockTagsProvider {
         addToTag(BlockTags.MINEABLE_WITH_PICKAXE, ChiselFamilies.COBBLED_DEEPSLATE.getFamily());
         addToTag(BlockTags.MINEABLE_WITH_PICKAXE, ChiselFamilies.DEEPSLATE.getFamily());
         addToTag(BlockTags.MINEABLE_WITH_PICKAXE, ChiselFamilies.DRIPSTONE.getFamily());
-        addToTag(BlockTags.MINEABLE_WITH_PICKAXE, ChiselFamilies.ELECTRUM.getFamily());
-        addToTag(BlockTags.MINEABLE_WITH_PICKAXE, ChiselFamilies.ENDERIUM.getFamily());
-        addToTag(BlockTags.MINEABLE_WITH_PICKAXE, ChiselFamilies.FLUORITE.getFamily());
-        addToTag(BlockTags.MINEABLE_WITH_PICKAXE, ChiselFamilies.GRAPHITE.getFamily());
         addToTag(BlockTags.MINEABLE_WITH_PICKAXE, ChiselFamilies.EMERALD.getFamily());
         addToTag(BlockTags.MINEABLE_WITH_PICKAXE, ChiselFamilies.END_STONE.getFamily());
         addToTag(BlockTags.MINEABLE_WITH_PICKAXE, ChiselFamilies.ENERGIZED_VOIDSTONE.getFamily());
@@ -136,15 +115,11 @@ public class ChiselBlockTags extends BlockTagsProvider {
         addToTag(BlockTags.MINEABLE_WITH_PICKAXE, ChiselFamilies.ICE.getFamily());
         addToTag(BlockTags.MINEABLE_WITH_PICKAXE, ChiselFamilies.PACKED_ICE.getFamily());
         addToTag(BlockTags.MINEABLE_WITH_PICKAXE, ChiselFamilies.BLUE_ICE.getFamily());
-        addToTag(BlockTags.MINEABLE_WITH_PICKAXE, ChiselFamilies.INVAR.getFamily());
-        addToTag(BlockTags.MINEABLE_WITH_PICKAXE, ChiselFamilies.IRIDIUM.getFamily());
         addToTag(BlockTags.MINEABLE_WITH_PICKAXE, ChiselFamilies.IRON.getFamily());
         addToTag(BlockTags.MINEABLE_WITH_PICKAXE, ChiselFamilies.IRON_BARS.getFamily());
         addToTag(BlockTags.MINEABLE_WITH_PICKAXE, ChiselFamilies.LABORATORY.getFamily());
         addToTag(BlockTags.MINEABLE_WITH_PICKAXE, ChiselFamilies.LAPIS.getFamily());
         addToTag(BlockTags.MINEABLE_WITH_PICKAXE, ChiselFamilies.LAVASTONE.getFamily());
-        addToTag(BlockTags.MINEABLE_WITH_PICKAXE, ChiselFamilies.LEAD.getFamily());
-        addToTag(BlockTags.MINEABLE_WITH_PICKAXE, ChiselFamilies.LUMIUM.getFamily());
         addToTag(BlockTags.MINEABLE_WITH_PICKAXE, ChiselFamilies.LIMESTONE.getFamily());
         addToTag(BlockTags.MINEABLE_WITH_PICKAXE, ChiselFamilies.MAGMA.getFamily());
         addToTag(BlockTags.MINEABLE_WITH_PICKAXE, ChiselFamilies.MARBLE.getFamily());
@@ -156,47 +131,27 @@ public class ChiselBlockTags extends BlockTagsProvider {
         addToTag(BlockTags.MINEABLE_WITH_PICKAXE, ChiselFamilies.MOSSY_TEMPLE.getFamily());
         addToTag(BlockTags.MINEABLE_WITH_PICKAXE, ChiselFamilies.NETHERBRICK.getFamily());
         addToTag(BlockTags.MINEABLE_WITH_PICKAXE, ChiselFamilies.NETHERRACK.getFamily());
-        addToTag(BlockTags.MINEABLE_WITH_PICKAXE, ChiselFamilies.NICKEL.getFamily());
-        addToTag(BlockTags.MINEABLE_WITH_PICKAXE, ChiselFamilies.OSMIUM.getFamily());
-        addToTag(BlockTags.MINEABLE_WITH_PICKAXE, ChiselFamilies.PERIDOT.getFamily());
         addToTag(BlockTags.MINEABLE_WITH_PICKAXE, ChiselFamilies.NETHERITE.getFamily());
         addToTag(BlockTags.MINEABLE_WITH_PICKAXE, ChiselFamilies.OBSIDIAN.getFamily());
-        addToTag(BlockTags.MINEABLE_WITH_PICKAXE, ChiselFamilies.PLATINUM.getFamily());
-        addToTag(BlockTags.MINEABLE_WITH_PICKAXE, ChiselFamilies.PLUTONIUM.getFamily());
-        addToTag(BlockTags.MINEABLE_WITH_PICKAXE, ChiselFamilies.RUBY.getFamily());
-        addToTag(BlockTags.MINEABLE_WITH_PICKAXE, ChiselFamilies.SALT.getFamily());
-        addToTag(BlockTags.MINEABLE_WITH_PICKAXE, ChiselFamilies.SAPPHIRE.getFamily());
-        addToTag(BlockTags.MINEABLE_WITH_PICKAXE, ChiselFamilies.SIGNALUM.getFamily());
-        addToTag(BlockTags.MINEABLE_WITH_PICKAXE, ChiselFamilies.SILICON.getFamily());
         addToTag(BlockTags.MINEABLE_WITH_PICKAXE, ChiselFamilies.PRISMARINE.getFamily());
         addToTag(BlockTags.MINEABLE_WITH_PICKAXE, ChiselFamilies.PRISMARINE_BRICKS.getFamily());
         addToTag(BlockTags.MINEABLE_WITH_PICKAXE, ChiselFamilies.DARK_PRISMARINE.getFamily());
         addToTag(BlockTags.MINEABLE_WITH_PICKAXE, ChiselFamilies.PURPUR.getFamily());
         addToTag(BlockTags.MINEABLE_WITH_PICKAXE, ChiselFamilies.QUARTZ.getFamily());
-        addToTag(BlockTags.MINEABLE_WITH_PICKAXE, ChiselFamilies.ROSE_QUARTZ.getFamily());
         addToTag(BlockTags.MINEABLE_WITH_PICKAXE, ChiselFamilies.RED_SANDSTONE.getFamily());
         addToTag(BlockTags.MINEABLE_WITH_PICKAXE, ChiselFamilies.REDSTONE.getFamily());
         addToTag(BlockTags.MINEABLE_WITH_PICKAXE, ChiselFamilies.RESIN.getFamily());
         addToTag(BlockTags.MINEABLE_WITH_PICKAXE, ChiselFamilies.ROAD_LINE.getFamily());
         addToTag(BlockTags.MINEABLE_WITH_PICKAXE, ChiselFamilies.SANDSTONE.getFamily());
         addToTag(BlockTags.MINEABLE_WITH_PICKAXE, ChiselFamilies.SHINGLE.getFamily());
-        addToTag(BlockTags.MINEABLE_WITH_PICKAXE, ChiselFamilies.SILVER.getFamily());
-        addToTag(BlockTags.MINEABLE_WITH_PICKAXE, ChiselFamilies.STAINLESS_STEEL.getFamily());
-        addToTag(BlockTags.MINEABLE_WITH_PICKAXE, ChiselFamilies.STEEL.getFamily());
         addToTag(BlockTags.MINEABLE_WITH_PICKAXE, ChiselFamilies.STEAMPUNK.getFamily());
         addToTag(BlockTags.MINEABLE_WITH_PICKAXE, ChiselFamilies.SULFUR.getFamily());
         addToTag(BlockTags.MINEABLE_WITH_PICKAXE, ChiselFamilies.CINNABAR.getFamily());
         addToTag(BlockTags.MINEABLE_WITH_PICKAXE, ChiselFamilies.TECHNICAL.getFamily());
         addToTag(BlockTags.MINEABLE_WITH_PICKAXE, ChiselFamilies.TEMPLE.getFamily());
         addToTag(BlockTags.MINEABLE_WITH_PICKAXE, ChiselFamilies.TERRACOTTA.getFamily());
-        addToTag(BlockTags.MINEABLE_WITH_PICKAXE, ChiselFamilies.TC_THAUMIUM.getFamily());
-        addToTag(BlockTags.MINEABLE_WITH_PICKAXE, ChiselFamilies.TIN.getFamily());
-        addToTag(BlockTags.MINEABLE_WITH_PICKAXE, ChiselFamilies.TITANIUM.getFamily());
-        addToTag(BlockTags.MINEABLE_WITH_PICKAXE, ChiselFamilies.TUNGSTEN.getFamily());
         addToTag(BlockTags.MINEABLE_WITH_PICKAXE, ChiselFamilies.TUFF.getFamily());
         addToTag(BlockTags.MINEABLE_WITH_PICKAXE, ChiselFamilies.TYRIAN.getFamily());
-        addToTag(BlockTags.MINEABLE_WITH_PICKAXE, ChiselFamilies.URANIUM.getFamily());
-        addToTag(BlockTags.MINEABLE_WITH_PICKAXE, ChiselFamilies.ZINC.getFamily());
         addToTag(BlockTags.MINEABLE_WITH_PICKAXE, ChiselFamilies.VALENTINES.getFamily());
         addToTag(BlockTags.MINEABLE_WITH_PICKAXE, ChiselFamilies.VOIDSTONE.getFamily());
         addToTag(BlockTags.MINEABLE_WITH_PICKAXE, ChiselFamilies.WARNING.getFamily());
@@ -216,53 +171,19 @@ public class ChiselBlockTags extends BlockTagsProvider {
         addToTag(BlockTags.MINEABLE_WITH_PICKAXE, ChiselFamilies.BONE_BLOCK.getFamily());
 
         // MARK: HARVEST TIERS
-        addToTag(BlockTags.NEEDS_STONE_TOOL, ChiselFamilies.ALUMINUM.getFamily());
-        addToTag(BlockTags.NEEDS_STONE_TOOL, ChiselFamilies.ANTIMONY.getFamily());
-        addToTag(BlockTags.NEEDS_STONE_TOOL, ChiselFamilies.BRASS.getFamily());
-        addToTag(BlockTags.NEEDS_STONE_TOOL, ChiselFamilies.BRONZE.getFamily());
-        addToTag(BlockTags.NEEDS_STONE_TOOL, ChiselFamilies.CHROMIUM.getFamily());
-        addToTag(BlockTags.NEEDS_STONE_TOOL, ChiselFamilies.COBALT.getFamily());
-        addToTag(BlockTags.NEEDS_STONE_TOOL, ChiselFamilies.CONSTANTAN.getFamily());
         addToTag(BlockTags.NEEDS_STONE_TOOL, ChiselFamilies.COPPER.getFamily());
         addToTag(BlockTags.NEEDS_STONE_TOOL, ChiselFamilies.EXPOSED_COPPER.getFamily());
         addToTag(BlockTags.NEEDS_STONE_TOOL, ChiselFamilies.WEATHERED_COPPER.getFamily());
         addToTag(BlockTags.NEEDS_STONE_TOOL, ChiselFamilies.OXIDIZED_COPPER.getFamily());
-        addToTag(BlockTags.NEEDS_STONE_TOOL, ChiselFamilies.ELECTRUM.getFamily());
-        addToTag(BlockTags.NEEDS_STONE_TOOL, ChiselFamilies.ENDERIUM.getFamily());
-        addToTag(BlockTags.NEEDS_STONE_TOOL, ChiselFamilies.FLUORITE.getFamily());
-        addToTag(BlockTags.NEEDS_STONE_TOOL, ChiselFamilies.GRAPHITE.getFamily());
         addToTag(BlockTags.NEEDS_STONE_TOOL, ChiselFamilies.FACTORY.getFamily());
         addToTag(BlockTags.NEEDS_STONE_TOOL, ChiselFamilies.FUTURA.getFamily());
         addToTag(BlockTags.NEEDS_STONE_TOOL, ChiselFamilies.HEX_PLATING.getFamily());
-        addToTag(BlockTags.NEEDS_STONE_TOOL, ChiselFamilies.INVAR.getFamily());
-        addToTag(BlockTags.NEEDS_STONE_TOOL, ChiselFamilies.IRIDIUM.getFamily());
         addToTag(BlockTags.NEEDS_STONE_TOOL, ChiselFamilies.IRON.getFamily());
         addToTag(BlockTags.NEEDS_STONE_TOOL, ChiselFamilies.LABORATORY.getFamily());
         addToTag(BlockTags.NEEDS_STONE_TOOL, ChiselFamilies.LAPIS.getFamily());
-        addToTag(BlockTags.NEEDS_STONE_TOOL, ChiselFamilies.LEAD.getFamily());
-        addToTag(BlockTags.NEEDS_STONE_TOOL, ChiselFamilies.LUMIUM.getFamily());
         addToTag(BlockTags.NEEDS_STONE_TOOL, ChiselFamilies.MILITARY.getFamily());
-        addToTag(BlockTags.NEEDS_STONE_TOOL, ChiselFamilies.NICKEL.getFamily());
-        addToTag(BlockTags.NEEDS_STONE_TOOL, ChiselFamilies.OSMIUM.getFamily());
-        addToTag(BlockTags.NEEDS_STONE_TOOL, ChiselFamilies.PERIDOT.getFamily());
-        addToTag(BlockTags.NEEDS_STONE_TOOL, ChiselFamilies.PLATINUM.getFamily());
-        addToTag(BlockTags.NEEDS_STONE_TOOL, ChiselFamilies.PLUTONIUM.getFamily());
-        addToTag(BlockTags.NEEDS_STONE_TOOL, ChiselFamilies.RUBY.getFamily());
-        addToTag(BlockTags.NEEDS_STONE_TOOL, ChiselFamilies.SALT.getFamily());
-        addToTag(BlockTags.NEEDS_STONE_TOOL, ChiselFamilies.SAPPHIRE.getFamily());
-        addToTag(BlockTags.NEEDS_STONE_TOOL, ChiselFamilies.SIGNALUM.getFamily());
-        addToTag(BlockTags.NEEDS_STONE_TOOL, ChiselFamilies.SILICON.getFamily());
-        addToTag(BlockTags.NEEDS_STONE_TOOL, ChiselFamilies.SILVER.getFamily());
-        addToTag(BlockTags.NEEDS_STONE_TOOL, ChiselFamilies.STAINLESS_STEEL.getFamily());
-        addToTag(BlockTags.NEEDS_STONE_TOOL, ChiselFamilies.STEEL.getFamily());
         addToTag(BlockTags.NEEDS_STONE_TOOL, ChiselFamilies.STEAMPUNK.getFamily());
         addToTag(BlockTags.NEEDS_STONE_TOOL, ChiselFamilies.TECHNICAL.getFamily());
-        addToTag(BlockTags.NEEDS_STONE_TOOL, ChiselFamilies.TC_THAUMIUM.getFamily());
-        addToTag(BlockTags.NEEDS_STONE_TOOL, ChiselFamilies.TIN.getFamily());
-        addToTag(BlockTags.NEEDS_STONE_TOOL, ChiselFamilies.TITANIUM.getFamily());
-        addToTag(BlockTags.NEEDS_STONE_TOOL, ChiselFamilies.TUNGSTEN.getFamily());
-        addToTag(BlockTags.NEEDS_STONE_TOOL, ChiselFamilies.URANIUM.getFamily());
-        addToTag(BlockTags.NEEDS_STONE_TOOL, ChiselFamilies.ZINC.getFamily());
         addToTag(BlockTags.NEEDS_STONE_TOOL, ChiselFamilies.RAW_IRON.getFamily());
         addToTag(BlockTags.NEEDS_STONE_TOOL, ChiselFamilies.RAW_COPPER.getFamily());
 
@@ -340,24 +261,6 @@ public class ChiselBlockTags extends BlockTagsProvider {
             addToTag(getTagForColor(family.getFamily().getFamilyName().substring("stained_glass_".length())), family.getFamily());
         });
 
-        DnStainedGlassFamily.FAMILY.forEach(family -> {
-            addToTag(Tags.Blocks.GLASS_BLOCKS, family.getFamily());
-            addToTag(BlockTags.IMPERMEABLE, family.getFamily());
-            addToTag(Tags.Blocks.DYED, family.getFamily());
-        });
-
-        DnOakFramedStainedGlassFamily.FAMILY.forEach(family -> {
-            addToTag(Tags.Blocks.GLASS_BLOCKS, family.getFamily());
-            addToTag(BlockTags.IMPERMEABLE, family.getFamily());
-            addToTag(Tags.Blocks.DYED, family.getFamily());
-        });
-
-        DnSteelFramedStainedGlassFamily.FAMILY.forEach(family -> {
-            addToTag(Tags.Blocks.GLASS_BLOCKS, family.getFamily());
-            addToTag(BlockTags.IMPERMEABLE, family.getFamily());
-            addToTag(Tags.Blocks.DYED, family.getFamily());
-        });
-
         ChiselFamilies.OAK_FRAMED_STAINED_GLASS.forEach(family -> {
             addToTag(Tags.Blocks.GLASS_BLOCKS, family.getFamily());
             addToTag(BlockTags.IMPERMEABLE, family.getFamily());
@@ -397,41 +300,6 @@ public class ChiselBlockTags extends BlockTagsProvider {
         addToTag(Tags.Blocks.STORAGE_BLOCKS, ChiselFamilies.RAW_GOLD.getFamily());
 
         // MARK: MODDED STORAGE BLOCKS
-        addToTag(Tags.Blocks.STORAGE_BLOCKS, ChiselFamilies.CHARCOAL.getFamily());
-        addToTag(Tags.Blocks.STORAGE_BLOCKS, ChiselFamilies.COAL_COKE.getFamily());
-        addToTag(Tags.Blocks.STORAGE_BLOCKS, ChiselFamilies.ALUMINUM.getFamily());
-        addToTag(Tags.Blocks.STORAGE_BLOCKS, ChiselFamilies.ANTIMONY.getFamily());
-        addToTag(Tags.Blocks.STORAGE_BLOCKS, ChiselFamilies.BRASS.getFamily());
-        addToTag(Tags.Blocks.STORAGE_BLOCKS, ChiselFamilies.BRONZE.getFamily());
-        addToTag(Tags.Blocks.STORAGE_BLOCKS, ChiselFamilies.CHROMIUM.getFamily());
-        addToTag(Tags.Blocks.STORAGE_BLOCKS, ChiselFamilies.COBALT.getFamily());
-        addToTag(Tags.Blocks.STORAGE_BLOCKS, ChiselFamilies.CONSTANTAN.getFamily());
-        addToTag(Tags.Blocks.STORAGE_BLOCKS, ChiselFamilies.ELECTRUM.getFamily());
-        addToTag(Tags.Blocks.STORAGE_BLOCKS, ChiselFamilies.ENDERIUM.getFamily());
-        addToTag(Tags.Blocks.STORAGE_BLOCKS, ChiselFamilies.FLUORITE.getFamily());
-        addToTag(Tags.Blocks.STORAGE_BLOCKS, ChiselFamilies.GRAPHITE.getFamily());
-        addToTag(Tags.Blocks.STORAGE_BLOCKS, ChiselFamilies.INVAR.getFamily());
-        addToTag(Tags.Blocks.STORAGE_BLOCKS, ChiselFamilies.IRIDIUM.getFamily());
-        addToTag(Tags.Blocks.STORAGE_BLOCKS, ChiselFamilies.LEAD.getFamily());
-        addToTag(Tags.Blocks.STORAGE_BLOCKS, ChiselFamilies.LUMIUM.getFamily());
-        addToTag(Tags.Blocks.STORAGE_BLOCKS, ChiselFamilies.NICKEL.getFamily());
-        addToTag(Tags.Blocks.STORAGE_BLOCKS, ChiselFamilies.OSMIUM.getFamily());
-        addToTag(Tags.Blocks.STORAGE_BLOCKS, ChiselFamilies.PERIDOT.getFamily());
-        addToTag(Tags.Blocks.STORAGE_BLOCKS, ChiselFamilies.PLATINUM.getFamily());
-        addToTag(Tags.Blocks.STORAGE_BLOCKS, ChiselFamilies.PLUTONIUM.getFamily());
-        addToTag(Tags.Blocks.STORAGE_BLOCKS, ChiselFamilies.RUBY.getFamily());
-        addToTag(Tags.Blocks.STORAGE_BLOCKS, ChiselFamilies.SALT.getFamily());
-        addToTag(Tags.Blocks.STORAGE_BLOCKS, ChiselFamilies.SAPPHIRE.getFamily());
-        addToTag(Tags.Blocks.STORAGE_BLOCKS, ChiselFamilies.SIGNALUM.getFamily());
-        addToTag(Tags.Blocks.STORAGE_BLOCKS, ChiselFamilies.SILICON.getFamily());
-        addToTag(Tags.Blocks.STORAGE_BLOCKS, ChiselFamilies.SILVER.getFamily());
-        addToTag(Tags.Blocks.STORAGE_BLOCKS, ChiselFamilies.STAINLESS_STEEL.getFamily());
-        addToTag(Tags.Blocks.STORAGE_BLOCKS, ChiselFamilies.STEEL.getFamily());
-        addToTag(Tags.Blocks.STORAGE_BLOCKS, ChiselFamilies.TIN.getFamily());
-        addToTag(Tags.Blocks.STORAGE_BLOCKS, ChiselFamilies.TITANIUM.getFamily());
-        addToTag(Tags.Blocks.STORAGE_BLOCKS, ChiselFamilies.TUNGSTEN.getFamily());
-        addToTag(Tags.Blocks.STORAGE_BLOCKS, ChiselFamilies.URANIUM.getFamily());
-        addToTag(Tags.Blocks.STORAGE_BLOCKS, ChiselFamilies.ZINC.getFamily());
 
         ChiselFamilies.getFamilies().forEach(family -> {
             if(!NOT_FRAMEABLE.contains(family.getFamily())) {

@@ -1,8 +1,0 @@
-{
-  "parent": "minecraft:block/cube_bottom_top",
-  "textures": {
-    "bottom": "chisel:block/peridot/peridot_thermal-bottom",
-    "side": "chisel:block/peridot/peridot_thermal-side",
-    "top": "chisel:block/peridot/peridot_thermal-top"
-  }
-}

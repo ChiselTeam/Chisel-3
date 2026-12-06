@@ -18,7 +18,6 @@ public class ChiselRegistries {
             .add(WeatheringChains.KEY, ChiselWeatheringRegistry::bootstrap)
                 .add(ChiselVariantFamilies.KEY, ChiselVariantFamilyRegistry::bootstrap)
                 .add(Registries.LOOT_TABLE, new ChiselLootTableProvider())
-                .recipe(ChiselRecipes::new)
-                .recipe(ChiselCompatRecipes::new);
+                .recipe(ChiselRecipes::new);
     }
 }

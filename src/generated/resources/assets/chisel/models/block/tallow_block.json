@@ -1,8 +1,0 @@
-{
-  "parent": "minecraft:block/cube_bottom_top",
-  "textures": {
-    "bottom": "chisel:block/tc_tallow/tallow_smooth",
-    "side": "chisel:block/tc_tallow/tallow_block-side",
-    "top": "chisel:block/tc_tallow/tallow_smooth"
-  }
-}

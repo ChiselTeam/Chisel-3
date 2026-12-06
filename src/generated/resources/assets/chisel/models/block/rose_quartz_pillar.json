@@ -1,8 +1,0 @@
-{
-  "parent": "minecraft:block/cube_bottom_top",
-  "textures": {
-    "bottom": "chisel:block/rose_quartz/rose_quartz_pillar-top",
-    "side": "chisel:block/rose_quartz/rose_quartz_pillar-side",
-    "top": "chisel:block/rose_quartz/rose_quartz_pillar-top"
-  }
-}

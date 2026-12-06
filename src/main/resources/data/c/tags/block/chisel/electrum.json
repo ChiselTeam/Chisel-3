@@ -1,6 +1,0 @@
-{
-  "values": [
-    {"id": "#c:storage_blocks/electrum", "required": false},
-    {"id": "ftbmaterials:electrum_block", "required": false}
-  ]
-}

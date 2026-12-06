@@ -93,7 +93,6 @@ public class ChiselLang extends LangHelper {
 
     private void addTabs() {
         add("itemGroup.tabChisel", "Chisel Items");
-        add("itemGroup.tabModdedChiselBlocks", "Modded Chisel Blocks");
         add("itemGroup.tabMetalChiselBlocks", "Metal Chisel Blocks");
         add("itemGroup.tabWoodChiselBlocks", "Wood Chisel Blocks");
         add("itemGroup.tabStoneChiselBlocks", "Stone Chisel Blocks");

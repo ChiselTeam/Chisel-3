@@ -2,7 +2,6 @@ package io.github.chiselteam.chisel.registry;
 
 import io.github.chiselteam.chisel.Chisel;
 import io.github.chiselteam.chisel.content.ChiselFamilies;
-import io.github.chiselteam.chisel.content.compat.CompatFamilies;
 import net.minecraft.core.registries.Registries;
 import net.minecraft.network.chat.Component;
 import net.minecraft.world.item.CreativeModeTab;
@@ -217,57 +216,6 @@ public class ChiselTabs {
                 ChiselFamilies.OAK_FRAMED_STAINED_GLASS.forEach(block -> block.getFamily().getVariants().forEach(variant -> output.accept(variant.getBlock())));
                 ChiselFamilies.STEEL_FRAMED_STAINED_GLASS.forEach(block -> block.getFamily().getVariants().forEach(variant -> output.accept(variant.getBlock())));
                 ChiselFamilies.STAINED_GLASS_PANE.forEach(block -> block.getFamily().getVariants().forEach(variant -> output.accept(variant.getBlock())));
-            })
-            .build());
-
-    public static final DeferredHolder<CreativeModeTab, CreativeModeTab> MODDED = CREATIVE_MODE_TABS.register("chisel_modded", () -> CreativeModeTab.builder()
-            .title(Component.translatable("itemGroup.tabModdedChiselBlocks"))
-            .icon(() -> new ItemStack(ChiselFamilies.BRONZE.getVariant("bronze_caution").get()))
-            .displayItems((_, output) -> {
-                List.of(
-                        ChiselFamilies.ALUMINUM,
-                        ChiselFamilies.ANTIMONY,
-                        ChiselFamilies.BRASS,
-                        ChiselFamilies.BRONZE,
-                        ChiselFamilies.CHARCOAL,
-                        ChiselFamilies.CHROMIUM,
-                        ChiselFamilies.COAL_COKE,
-                        ChiselFamilies.COBALT,
-                        ChiselFamilies.CONSTANTAN,
-                        ChiselFamilies.ELECTRUM,
-                        ChiselFamilies.ENDERIUM,
-                        ChiselFamilies.FLUORITE,
-                        ChiselFamilies.GRAPHITE,
-                        ChiselFamilies.INVAR,
-                        ChiselFamilies.IRIDIUM,
-                        ChiselFamilies.LEAD,
-                        ChiselFamilies.LUMIUM,
-                        ChiselFamilies.NICKEL,
-                        ChiselFamilies.OSMIUM,
-                        ChiselFamilies.PERIDOT,
-                        ChiselFamilies.PLATINUM,
-                        ChiselFamilies.PLUTONIUM,
-                        ChiselFamilies.RUBY,
-                        ChiselFamilies.SALT,
-                        ChiselFamilies.SAPPHIRE,
-                        ChiselFamilies.SIGNALUM,
-                        ChiselFamilies.SILICON,
-                        ChiselFamilies.SILVER,
-                        ChiselFamilies.STAINLESS_STEEL,
-                        ChiselFamilies.STEEL,
-                        ChiselFamilies.TIN,
-                        ChiselFamilies.TITANIUM,
-                        ChiselFamilies.TUNGSTEN,
-                        ChiselFamilies.URANIUM,
-                        ChiselFamilies.ZINC
-                ).forEach(family -> family.getFamily().getVariants().forEach(variant -> {
-                    if (variant.shouldGenerateModel() && variant.isInTab())
-                        output.accept(variant.getBlock());
-                }));
-                CompatFamilies.visibleFamilies().forEach(family -> family.getFamily().getVariants().forEach(variant -> {
-                    if (variant.shouldGenerateModel() && variant.isInTab())
-                        output.accept(variant.getBlock());
-                }));
             })
             .build());
 
