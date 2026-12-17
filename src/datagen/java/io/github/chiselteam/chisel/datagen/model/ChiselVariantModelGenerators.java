@@ -59,6 +59,7 @@ public class ChiselVariantModelGenerators {
 
         registerGenerator(MULTI_LAYER_CONNECTED, () -> new MultiLayerCTMModelGenerator(false));
         registerGenerator(MULTI_LAYER_CONNECTED_TINTED, MultiLayerCTMTintedModelGenerator::new);
+        registerGenerator(FUTURA, FuturaModelGenerator::new);
         registerGenerator(MULTI_LAYER_CONNECTED_GLOW, () -> new MultiLayerCTMModelGenerator(true));
         registerGenerator(LAYERED_MULTI_LAYER_CONNECTED_GLOW, () -> new MultiLayerCTMModelGenerator(true, true));
 

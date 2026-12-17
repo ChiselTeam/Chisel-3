@@ -1,7 +1,4 @@
 {
-  "variants": {
-    "": {
-      "model": "chisel:block/futura_controller"
-    }
-  }
+  "neoforge:definition_type": "chisel:futura",
+  "model": "chisel:block/futura_controller"
 }
