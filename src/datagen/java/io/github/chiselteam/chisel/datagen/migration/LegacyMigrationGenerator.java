@@ -147,6 +147,7 @@ public final class LegacyMigrationGenerator {
     }
 
     private static List<String> candidates(String profile, String path) {
+        if (profile.equals("modern") && path.equals("futura/mysterious_cube")) return List.of("futura_matrix");
         if (path.contains("auto_chisel")) return List.of();
         String[] parts = path.split("/");
         if (parts.length < 2) return List.of(path);

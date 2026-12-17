@@ -1,6 +1,7 @@
 package io.github.chiselteam.chisel.api.family;
 
 import com.mojang.serialization.Codec;
+import com.periut.chisel.block.ChiselGroupLookup;
 import com.mojang.serialization.codecs.RecordCodecBuilder;
 import io.github.chiselteam.chisel.util.TorchStates;
 import net.minecraft.core.registries.BuiltInRegistries;
@@ -64,6 +65,11 @@ public class VariantFamily {
         }
         all.addAll(variants);
         all.addAll(hiddenVariants);
+        ChiselGroupLookup.forEachBlock(familyName, block -> {
+            if (all.stream().noneMatch(existing -> existing.getBlock() == block)) {
+                all.add(new Variant(block, this));
+            }
+        });
 
         all.sort(Comparator.comparing(variant -> BuiltInRegistries.BLOCK.getKey(variant.getBlock()).getNamespace().equals("minecraft") ? 0 : 1));
 

@@ -20,6 +20,8 @@ import net.minecraft.world.item.crafting.Ingredient;
 import net.minecraft.world.level.ItemLike;
 import net.minecraft.world.level.block.Blocks;
 import net.neoforged.neoforge.common.Tags;
+import net.neoforged.neoforge.common.conditions.ModLoadedCondition;
+import net.neoforged.neoforge.common.conditions.NotCondition;
 import org.jetbrains.annotations.NotNull;
 
 import java.util.concurrent.CompletableFuture;
@@ -344,12 +346,21 @@ public class ChiselRecipes extends RecipeProvider {
                 .unlockedBy("has_vine", has(Blocks.VINE))
                 .save(output);
 
+        // Continuum 2 removes both stone tools from progression.
+        var continuum = new ModLoadedCondition("ftbcontinuum2companion");
         shapeless(RecipeCategory.MISC, ChiselItems.SMASHING_ROCK, 16)
                 .requires(Items.STONE_PICKAXE)
                 .requires(Items.GLASS_BOTTLE)
                 .requires(Items.STONE_SHOVEL)
                 .unlockedBy("has_stone_pickaxe", has(Items.STONE_PICKAXE))
-                .save(output);
+                .save(output.withConditions(new NotCondition(continuum)));
+
+        shapeless(RecipeCategory.MISC, ChiselItems.SMASHING_ROCK, 16)
+                .requires(Items.IRON_PICKAXE)
+                .requires(Items.GLASS_BOTTLE)
+                .requires(Items.IRON_SHOVEL)
+                .unlockedBy("has_iron_pickaxe", has(Items.IRON_PICKAXE))
+                .save(output.withConditions(continuum), ResourceLocation.parse("chisel:smashingrock_continuum"));
 
         shapeless(RecipeCategory.MISC, ChiselItems.BUILDERS_HANDBOOK, 1)
                 .requires(ChiselTags.CHISEL)

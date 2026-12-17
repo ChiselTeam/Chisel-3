@@ -48,6 +48,20 @@ public final class LegacyWorldMigration {
         }
         addAliases(mappings, blocks::addAlias);
         addAliases(mappings, items::addAlias);
+        // Modern also accepted this former Chisel Chipped Integration ID in packs and saves.
+        ResourceLocation oldCobalt = ResourceLocation.parse("chisel_chipped_integration:metal_cobalt_thermal");
+        ResourceLocation cobalt = ResourceLocation.parse("chisel:cobalt_thermal");
+        blocks.addAlias(oldCobalt, cobalt);
+        items.addAlias(oldCobalt, cobalt);
+
+        // These are item IDs only. Never create matching aliases in the block registry.
+        items.addAlias(ResourceLocation.parse("chisel:chisel"), ResourceLocation.parse("chisel:chisel_iron"));
+        items.addAlias(ResourceLocation.parse("chisel:iron_chisel"), ResourceLocation.parse("chisel:chisel_iron"));
+        items.addAlias(ResourceLocation.parse("chisel:diamond_chisel"), ResourceLocation.parse("chisel:chisel_diamond"));
+        // Modern's high-tech tool has no exact counterpart. Use our top-tier chisel.
+        items.addAlias(ResourceLocation.parse("chisel:hitech_chisel"), ResourceLocation.parse("chisel:chisel_obsidian"));
+        items.addAlias(ResourceLocation.parse("chisel:ball_o_moss"), ResourceLocation.parse("chisel:ballomoss"));
+        items.addAlias(ResourceLocation.parse("chisel:cloud_in_a_bottle"), ResourceLocation.parse("chisel:cloudinabottle"));
         // containsKey checks actual registrations; registry get/resolve also follow aliases.
         installed = new LegacyWorldMigration(mappings, id -> {
             ResourceLocation name = ResourceLocation.tryParse(id);
