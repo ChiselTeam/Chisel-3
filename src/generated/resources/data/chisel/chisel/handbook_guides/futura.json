@@ -33,26 +33,32 @@
           "z": 0
         },
         {
-          "state": "chisel:futura_screen_cyan",
+          "state": "chisel:futura_rainbow_orange",
           "x": -1,
           "y": 1,
           "z": 0
         },
         {
-          "state": "chisel:futura_screen_gray",
+          "state": "chisel:futura_screen_cyan",
           "x": 0,
           "y": 1,
           "z": 0
         },
         {
-          "state": "chisel:futura_matrix",
+          "state": "chisel:futura_screen_gray",
           "x": 1,
           "y": 1,
           "z": 0
         },
         {
-          "state": "chisel:futura_matrix_purple",
+          "state": "chisel:futura_matrix",
           "x": -1,
+          "y": 0,
+          "z": 0
+        },
+        {
+          "state": "chisel:futura_matrix_purple",
+          "x": 0,
           "y": 0,
           "z": 0
         }

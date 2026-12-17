@@ -14,6 +14,7 @@ public class ChiselModelHandlers {
     public static final VariantModelHandler CONNECTED_TBS = new TBSCTMVariantModelHandler("connected_tbs");
     public static final VariantModelHandler CTMV = new DirectionalCTMVariantModelHandler("ctmv", false);
     public static final VariantModelHandler CTMH = new DirectionalCTMVariantModelHandler("ctmh", false);
+    public static final VariantModelHandler FUTURA = new CubeAllVariantModelHandler("futura");
     public static final VariantModelHandler MULTI_LAYER = new CubeAllVariantModelHandler("multi_layer");
     public static final VariantModelHandler MULTI_LAYER_TBS = new CubeAllVariantModelHandler("multi_layer_tbs");
     public static final VariantModelHandler MULTI_LAYER_TBS_TINTED = new CubeAllVariantModelHandler("multi_layer_tbs_tinted");
@@ -72,6 +73,7 @@ public class ChiselModelHandlers {
         VariantModelHandlers.register(CONNECTED_TBS);
         VariantModelHandlers.register(CTMV);
         VariantModelHandlers.register(CTMH);
+        VariantModelHandlers.register(FUTURA);
         VariantModelHandlers.register(MULTI_LAYER);
         VariantModelHandlers.register(MULTI_LAYER_TBS);
         VariantModelHandlers.register(MULTI_LAYER_TBS_TINTED);
