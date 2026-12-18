@@ -243,6 +243,7 @@ modrinth {
     versionName = "${mod_name}-${mod_version}"
     versionNumber = mod_version
     versionType = release_type
+    changelog = file("CHANGELOG.md").text
     uploadFile = jar
     gameVersions = [minecraft_version]
     loaders = ["neoforge"]

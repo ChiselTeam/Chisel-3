@@ -2,6 +2,22 @@
 
 All notable changes to this project will be documented in this file.
 
+## [1.21.1.4]
+
+### Added
+
+- Added the animated orange Futura Rainbow block and included it in the Builder's Handbook.
+- Added Factory Blocks 1.4.0 compatibility for Chisel block groups.
+
+### Changed
+
+- Futura Controllers and Purple Matrix blocks now connect their animated patterns when placed together.
+- Smashing Rock uses iron tools instead of stone tools when the FTB Continuum 2 companion mod is installed.
+
+### Fixed
+
+- Improved world migration for legacy chisels, Ball o' Moss, Cloud in a Bottle, and Cobalt Thermal blocks.
+
 ## [1.21.1.3]
 
 ### Fixed
