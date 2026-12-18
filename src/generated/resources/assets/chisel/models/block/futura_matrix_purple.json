@@ -1,6 +1,4 @@
 {
-  "parent": "minecraft:block/cube_all",
-  "textures": {
-    "all": "chisel:block/futura/futura_matrix_purple"
-  }
+  "loader": "chisel:futura",
+  "model": "chisel:block/futura_matrix_purple"
 }

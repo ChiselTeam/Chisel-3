@@ -1,3 +1,3 @@
 {
-  "parent": "chisel:block/futura_controller"
+  "parent": "chisel:block/futura_controller_single"
 }
