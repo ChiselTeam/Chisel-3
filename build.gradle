@@ -225,6 +225,7 @@ tasks.register('publishCurseForge', TaskPublishCurseForge) {
 
     mainFile.changelog = file('CHANGELOG.md')
     mainFile.addModLoader("neoforge")
+    mainFile.addGameVersion(minecraft_version)
     mainFile.releaseType = release_type
     mainFile.addRequirement("ctm-lib")
     mainFile.addGameVersion("Client", "Server")
