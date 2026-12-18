@@ -2,6 +2,16 @@
 
 All notable changes to this project will be documented in this file.
 
+## [26.3.0.3]
+
+### Added
+
+- Added the animated orange Futura Rainbow block and included it in the Builder's Handbook.
+
+### Changed
+
+- Futura Controllers and Purple Matrix blocks now connect their animated patterns when placed together.
+
 ## [26.3.0.2]
 
 ### Fixed
