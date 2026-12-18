@@ -32,6 +32,7 @@ public class ChiselVariantModelGenerators {
         if (initialized) return;
         initialized = true;
 
+        registerGenerator(FUTURA, FuturaModelGenerator::new);
         registerGenerator(CUBE_ALL, CubeAllModelGenerator::new);
         registerGenerator(SHADELESS, ShadelessModelGenerator::new);
         registerGenerator(SHADELESS_MULTI_LAYER, ShadelessMultiLayerModelGenerator::new);
